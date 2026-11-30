@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-11-29T20:34:06.206Z",
+  "generatedAt": "2026-11-30T08:27:20.966Z",
   "items": [
+    {
+      "title": "UK&#8217;s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+      "link": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+      "source": "SecurityWeek",
+      "pubDate": "2026-11-30T08:22:53.000Z",
+      "snippet": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK&#8217;s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared fir…"
+    },
+    {
+      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+      "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-11-30T05:46:07.000Z",
+      "snippet": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communic…"
+    },
     {
       "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
       "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
@@ -289,13 +303,6 @@
       "snippet": "Drupal warns that its previous installer patch left some websites vulnerable to takeover, with attackers already exploiting the gap. The post Drupal Installer Patch Left a Gap Attackers Are Already Exploiting appeared fi…"
     },
     {
-      "title": "1Password Breach Exposes Customer Data, Internal Source Code",
-      "link": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
-      "source": "SecurityWeek",
-      "pubDate": "2026-11-26T08:32:10.000Z",
-      "snippet": "A hacker used a compromised employee GitHub account to push malicious code and steal customer records, but vaults were not accessed. The post 1Password Breach Exposes Customer Data, Internal Source Code appeared first on…"
-    },
-    {
       "title": "Cyprus Becomes Espionage Target for Iranian Hackers",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
       "source": "Dark Reading",
@@ -364,13 +371,6 @@
       "source": "Dark Reading",
       "pubDate": "2026-11-25T14:00:00.000Z",
       "snippet": "From the Port of Santos in Brazil to a pipeline in Argentina, cyberattacks are increasingly affecting industrial systems throughout the region."
-    },
-    {
-      "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
-      "link": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-11-25T12:48:54.000Z",
-      "snippet": "Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr. The vulnerabilities in question are CVE-2026-120705 and CVE-2026-129243, details of which are below - CVE-2026-…"
     },
     {
       "title": "What Chasing the Holy Grail of Hacking Was Like",
