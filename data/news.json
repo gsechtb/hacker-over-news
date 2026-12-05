@@ -1,6 +1,41 @@
 {
-  "generatedAt": "2026-12-04T20:53:13.393Z",
+  "generatedAt": "2026-12-05T07:49:48.671Z",
   "items": [
+    {
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-05T05:55:22.000Z",
+      "snippet": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital righ…"
+    },
+    {
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-05T05:51:09.000Z",
+      "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploi…"
+    },
+    {
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-04T21:56:42.000Z",
+      "snippet": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]"
+    },
+    {
+      "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+      "link": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+      "source": "The Record",
+      "pubDate": "2026-12-04T21:00:00.000Z",
+      "snippet": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration."
+    },
+    {
+      "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+      "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+      "source": "Dark Reading",
+      "pubDate": "2026-12-04T20:39:25.000Z",
+      "snippet": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution."
+    },
     {
       "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
       "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
@@ -91,13 +126,6 @@
       "source": "The Record",
       "pubDate": "2026-12-04T14:13:00.000Z",
       "snippet": "A November 30 incident forced the Poland's National Public Health Institute to take down connections with some external services."
-    },
-    {
-      "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
-      "link": "https://therecord.media/cryptography-google-chrome-security",
-      "source": "The Record",
-      "pubDate": "2026-12-04T14:00:00.000Z",
-      "snippet": "Google announced that the Chrome web browser will stop trusting certificates issued using one of the internet’s most widely used cryptographic algorithms, amid broader concerns about new unconfirmed cryptographic vulnera…"
     },
     {
       "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
@@ -352,27 +380,6 @@
       "snippet": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes Two Years of Chinese Espionage Orders appeared first…"
     },
     {
-      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-      "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-03T15:01:11.000Z",
-      "snippet": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]"
-    },
-    {
-      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-      "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-03T14:13:09.000Z",
-      "snippet": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality s…"
-    },
-    {
-      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-      "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-03T12:34:55.000Z",
-      "snippet": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into givin…"
-    },
-    {
       "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
       "source": "Dark Reading",
@@ -413,13 +420,6 @@
       "source": "Dark Reading",
       "pubDate": "2026-12-02T07:00:00.000Z",
       "snippet": "Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program."
-    },
-    {
-      "title": "Canada Spots AI Threats to Government Networks",
-      "link": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
-      "source": "Dark Reading",
-      "pubDate": "2026-12-01T21:33:10.000Z",
-      "snippet": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries."
     }
   ]
 }
