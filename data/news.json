@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-05T20:31:44.317Z",
+  "generatedAt": "2026-12-06T07:37:32.418Z",
   "items": [
+    {
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-05T20:33:30.000Z",
+      "snippet": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]"
+    },
     {
       "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
       "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
@@ -350,13 +357,6 @@
       "source": "Dark Reading",
       "pubDate": "2026-12-03T22:27:31.000Z",
       "snippet": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers."
-    },
-    {
-      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-      "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-03T22:14:03.000Z",
-      "snippet": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]"
     },
     {
       "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
