@@ -1,19 +1,131 @@
 {
-  "generatedAt": "2026-12-11T15:09:54.158Z",
+  "generatedAt": "2026-12-12T09:37:33.736Z",
   "items": [
+    {
+      "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+      "link": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+      "source": "The Record",
+      "pubDate": "2026-12-11T21:22:00.000Z",
+      "snippet": "The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and mitigation tools to strengthen the security posture” of covered federal agenci…"
+    },
+    {
+      "title": "International Police Take Down Chaos Ransomware, Arrest 4",
+      "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+      "source": "Dark Reading",
+      "pubDate": "2026-12-11T21:13:30.000Z",
+      "snippet": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members."
+    },
+    {
+      "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+      "link": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+      "source": "The Record",
+      "pubDate": "2026-12-11T21:02:00.000Z",
+      "snippet": "After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them."
+    },
+    {
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-11T20:16:48.000Z",
+      "snippet": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]"
+    },
+    {
+      "title": "Think tank rejects idea of Cyber Force, saying it would ‘create new seams’",
+      "link": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
+      "source": "The Record",
+      "pubDate": "2026-12-11T19:44:00.000Z",
+      "snippet": "The National Academies of Sciences, Engineering, and Medicine (NASEM) said it \"recommends adopting workforce and acquisition reforms but recommends against starting a new cyber service.\""
+    },
+    {
+      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+      "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-11T19:28:28.000Z",
+      "snippet": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]"
+    },
+    {
+      "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
+      "link": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+      "source": "The Record",
+      "pubDate": "2026-12-11T18:55:00.000Z",
+      "snippet": "The Department of Labor told Recorded Future News that it is coordinating with multiple state agencies to address the outages, which were first reported on Thursday."
+    },
+    {
+      "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
+      "source": "Dark Reading",
+      "pubDate": "2026-12-11T18:26:41.000Z",
+      "snippet": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat."
+    },
+    {
+      "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
+      "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
+      "source": "Dark Reading",
+      "pubDate": "2026-12-11T18:24:17.000Z",
+      "snippet": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts."
+    },
+    {
+      "title": "Czech government shuts down IT systems to contain cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-11T18:20:25.000Z",
+      "snippet": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]"
+    },
+    {
+      "title": "Unpatched critical orjson Python library flaws allow code execution",
+      "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-11T17:48:35.000Z",
+      "snippet": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitra…"
+    },
+    {
+      "title": "FL Studio tells users 'please update' to fix code execution flaw",
+      "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-11T17:30:58.000Z",
+      "snippet": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a us…"
+    },
+    {
+      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+      "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-11T17:09:20.000Z",
+      "snippet": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025…"
+    },
+    {
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-11T16:41:37.000Z",
+      "snippet": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) f…"
+    },
+    {
+      "title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
+      "link": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+      "source": "The Record",
+      "pubDate": "2026-12-11T16:28:00.000Z",
+      "snippet": "Researcher Eaton Zveare breached the passport systems of six countries and posted information about the vulnerabilities he exploited, as well as redacted images from celebrities' and politicians' passports."
+    },
+    {
+      "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
+      "link": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
+      "source": "SecurityWeek",
+      "pubDate": "2026-12-11T15:25:18.000Z",
+      "snippet": "Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware. The post In Other News: Cyber C…"
+    },
+    {
+      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+      "link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-11T15:01:11.000Z",
+      "snippet": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critic…"
+    },
     {
       "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
       "link": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
       "source": "SecurityWeek",
       "pubDate": "2026-12-11T14:15:00.000Z",
       "snippet": "Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover. The post Your Board Knows the Cybersecurity Budget…"
-    },
-    {
-      "title": "Consumer gift card balances are vanishing amid a wave of cyberattacks",
-      "link": "https://therecord.media/runa-britain-gift-card-cyberattacks",
-      "source": "The Record",
-      "pubDate": "2026-12-11T14:11:00.000Z",
-      "snippet": "Runa, a British gift card provider, and several of its business customers have filed breach reports. Meanwhile consumers are left struggling to figure out who should reimburse them."
     },
     {
       "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
@@ -70,13 +182,6 @@
       "source": "SecurityWeek",
       "pubDate": "2026-12-11T11:54:55.000Z",
       "snippet": "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026. The post Avant Data Breach Impacts Close to 11 Million People appeared first on SecurityWeek ."
-    },
-    {
-      "title": "Cyberattack on Czech Interior Ministry disrupts public services nationwide",
-      "link": "https://therecord.media/cyberattack-hits-czech-interior-ministry",
-      "source": "The Record",
-      "pubDate": "2026-12-11T11:30:00.000Z",
-      "snippet": "The Czech Republic suspended a range of government services on Friday, including the issuance of passports, identity cards and driver’s licenses, following a cyberattack on the country’s Interior Ministry."
     },
     {
       "title": "GitHub says hackers breached 4,300 internal repos in May incident",
@@ -191,13 +296,6 @@
       "snippet": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]"
     },
     {
-      "title": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
-      "link": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
-      "source": "The Record",
-      "pubDate": "2026-12-10T22:01:00.000Z",
-      "snippet": "Researchers said the phone of Thai opposition politician Natthaphong Ruengpanyawut was infected with a dangerous new spyware strain."
-    },
-    {
       "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
       "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
       "source": "Dark Reading",
@@ -226,25 +324,11 @@
       "snippet": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]"
     },
     {
-      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-      "link": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-10T19:39:59.000Z",
-      "snippet": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will…"
-    },
-    {
       "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
       "link": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
       "source": "Dark Reading",
       "pubDate": "2026-12-10T19:38:50.000Z",
       "snippet": "Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn."
-    },
-    {
-      "title": "Trump cyber chief nominee vows to address escalating threats, dodges questions about 2020 election",
-      "link": "https://therecord.media/national-cyber-director-trump",
-      "source": "The Record",
-      "pubDate": "2026-12-10T18:45:00.000Z",
-      "snippet": "President Donald Trump’s nominee to be the next White House cyber czar offered vague plans on how to address the rise of AI-enabled hacks and restore the hollowed-out federal cyber workforce."
     },
     {
       "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
@@ -275,27 +359,6 @@
       "snippet": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. Th…"
     },
     {
-      "title": "Threat hunting with Wazuh: Finding threats that evade detection",
-      "link": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-10T17:28:06.000Z",
-      "snippet": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-…"
-    },
-    {
-      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-10T17:14:11.000Z",
-      "snippet": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]"
-    },
-    {
-      "title": "Raskin demands answers from FBI director over hacks that compromised sensitive data",
-      "link": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches",
-      "source": "The Record",
-      "pubDate": "2026-12-10T17:09:00.000Z",
-      "snippet": "In a letter addressed to Patel on Wednesday, Rep. Jamie Raskin of Maryland asked him to appear before the committee by the end of the year."
-    },
-    {
       "title": "Emperador Ransomware Attack Spills From One Company to Another",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
       "source": "Dark Reading",
@@ -310,53 +373,11 @@
       "snippet": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel featu…"
     },
     {
-      "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
-      "link": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
-      "source": "SecurityWeek",
-      "pubDate": "2026-12-10T15:31:31.000Z",
-      "snippet": "More than 2,200 servers across over 2,000 organizations have been affected as attackers diversify their payloads. The post Exploitation of NemesIIS .NET Framework Flaw Surges appeared first on SecurityWeek ."
-    },
-    {
-      "title": "Nestlé confirms cyberattack impacting customer, partner data",
-      "link": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-10T14:04:41.000Z",
-      "snippet": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]"
-    },
-    {
-      "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-      "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-10T14:00:57.000Z",
-      "snippet": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142…"
-    },
-    {
-      "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
-      "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-10T12:15:11.000Z",
-      "snippet": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]"
-    },
-    {
       "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
       "link": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
       "source": "Dark Reading",
       "pubDate": "2026-12-10T11:20:00.000Z",
       "snippet": "Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps."
-    },
-    {
-      "title": "Microsoft fixes printing issues triggered by security updates",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-10T10:52:26.000Z",
-      "snippet": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]"
-    },
-    {
-      "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-10T09:44:22.000Z",
-      "snippet": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]"
     },
     {
       "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
@@ -399,27 +420,6 @@
       "source": "Krebs on Security",
       "pubDate": "2026-12-09T00:42:14.000Z",
       "snippet": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a c…"
-    },
-    {
-      "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
-      "source": "Dark Reading",
-      "pubDate": "2026-12-08T22:35:06.000Z",
-      "snippet": "December's release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed &quot;NemesIIS.&quot;"
-    },
-    {
-      "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
-      "source": "Dark Reading",
-      "pubDate": "2026-12-08T21:38:32.000Z",
-      "snippet": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks."
-    },
-    {
-      "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
-      "link": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
-      "source": "Dark Reading",
-      "pubDate": "2026-12-08T21:19:05.000Z",
-      "snippet": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day."
     }
   ]
 }
