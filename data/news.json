@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-13T04:29:19.266Z",
+  "generatedAt": "2026-12-13T21:40:34.513Z",
   "items": [
+    {
+      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-13T15:26:13.000Z",
+      "snippet": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]"
+    },
+    {
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-13T06:14:43.000Z",
+      "snippet": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing cam…"
+    },
     {
       "title": "EVE Online data breach exposes players' real-world identities",
       "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
@@ -118,7 +132,7 @@
       "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
       "source": "Dark Reading",
       "pubDate": "2026-12-11T18:24:17.000Z",
-      "snippet": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts."
+      "snippet": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say."
     },
     {
       "title": "Czech government shuts down IT systems to contain cyberattack",
@@ -331,13 +345,6 @@
       "snippet": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1),…"
     },
     {
-      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-      "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-10T23:15:51.000Z",
-      "snippet": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware…"
-    },
-    {
       "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
       "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
       "source": "Dark Reading",
@@ -357,13 +364,6 @@
       "source": "Dark Reading",
       "pubDate": "2026-12-10T19:38:50.000Z",
       "snippet": "Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn."
-    },
-    {
-      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-      "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-10T18:44:25.000Z",
-      "snippet": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a cas…"
     },
     {
       "title": "Emperador Ransomware Attack Spills From One Company to Another",
