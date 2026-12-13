@@ -1,6 +1,62 @@
 {
-  "generatedAt": "2026-12-12T09:37:33.736Z",
+  "generatedAt": "2026-12-13T04:29:19.266Z",
   "items": [
+    {
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-12T17:50:56.000Z",
+      "snippet": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]"
+    },
+    {
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-12T15:16:54.000Z",
+      "snippet": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driv…"
+    },
+    {
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-12T14:10:19.000Z",
+      "snippet": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why sec…"
+    },
+    {
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-12T11:48:35.000Z",
+      "snippet": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger…"
+    },
+    {
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-12T10:53:27.000Z",
+      "snippet": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terra…"
+    },
+    {
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-12T10:10:06.000Z",
+      "snippet": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server,…"
+    },
+    {
+      "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+      "link": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+      "source": "SecurityWeek",
+      "pubDate": "2026-12-12T10:06:50.000Z",
+      "snippet": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek ."
+    },
+    {
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-12T09:44:28.000Z",
+      "snippet": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft…"
+    },
     {
       "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
       "link": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
@@ -233,13 +289,6 @@
       "snippet": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]"
     },
     {
-      "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
-      "link": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
-      "source": "SecurityWeek",
-      "pubDate": "2026-12-11T08:15:39.000Z",
-      "snippet": "The information of White House personnel, federal judges and congressional staff was compromised. The post Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says appeared first…"
-    },
-    {
       "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
       "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
       "source": "The Hacker News",
@@ -289,13 +338,6 @@
       "snippet": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware…"
     },
     {
-      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-10T22:37:40.000Z",
-      "snippet": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]"
-    },
-    {
       "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
       "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
       "source": "Dark Reading",
@@ -303,25 +345,11 @@
       "snippet": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond."
     },
     {
-      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-      "link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-10T21:38:10.000Z",
-      "snippet": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]"
-    },
-    {
       "title": "Who Knew DNA Could Secure Data Storage?",
       "link": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
       "source": "Dark Reading",
       "pubDate": "2026-12-10T20:38:29.000Z",
       "snippet": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns."
-    },
-    {
-      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-10T20:18:19.000Z",
-      "snippet": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]"
     },
     {
       "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
@@ -338,39 +366,11 @@
       "snippet": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a cas…"
     },
     {
-      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-      "link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-10T18:18:28.000Z",
-      "snippet": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been describ…"
-    },
-    {
-      "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
-      "link": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-10T18:07:02.000Z",
-      "snippet": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up help…"
-    },
-    {
-      "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
-      "link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-10T17:43:18.000Z",
-      "snippet": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. Th…"
-    },
-    {
       "title": "Emperador Ransomware Attack Spills From One Company to Another",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
       "source": "Dark Reading",
       "pubDate": "2026-12-10T16:33:02.000Z",
       "snippet": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack."
-    },
-    {
-      "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
-      "link": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-10T16:23:21.000Z",
-      "snippet": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel featu…"
     },
     {
       "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
