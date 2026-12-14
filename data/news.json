@@ -1,6 +1,160 @@
 {
-  "generatedAt": "2026-12-13T21:40:34.513Z",
+  "generatedAt": "2026-12-14T14:09:55.099Z",
   "items": [
+    {
+      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-14T14:04:56.000Z",
+      "snippet": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]"
+    },
+    {
+      "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+      "link": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+      "source": "SecurityWeek",
+      "pubDate": "2026-12-14T13:30:05.000Z",
+      "snippet": "Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution. The post Critical Vite Vulnerability Exploited Before CVE Publication appeared first on SecurityWeek ."
+    },
+    {
+      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+      "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-14T13:16:33.000Z",
+      "snippet": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative ne…"
+    },
+    {
+      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+      "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-14T13:16:08.000Z",
+      "snippet": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\"…"
+    },
+    {
+      "title": "Poland’s national airline confirms data theft as cyberattacks hit European aviation",
+      "link": "https://therecord.media/poland-airline-cyberattack-europe",
+      "source": "The Record",
+      "pubDate": "2026-12-14T13:15:00.000Z",
+      "snippet": "LOT Polish Airlines, confirmed over the weekend that hackers stole customer data after compromising a third-party supplier — the latest in a string of cyber incidents affecting the European aviation industry."
+    },
+    {
+      "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-14T12:53:26.000Z",
+      "snippet": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]"
+    },
+    {
+      "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
+      "link": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
+      "source": "SecurityWeek",
+      "pubDate": "2026-12-14T12:53:15.000Z",
+      "snippet": "The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits. The post Social Security Administration Cuts Off Some Computer Connections From States Amid Cy…"
+    },
+    {
+      "title": "MedCom Solutions Data Breach Affects 500,000 People",
+      "link": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+      "source": "SecurityWeek",
+      "pubDate": "2026-12-14T12:19:01.000Z",
+      "snippet": "Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider. The post MedCom Solutions Data Breach Affects 500,000 People appeared first on SecurityWeek ."
+    },
+    {
+      "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+      "link": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+      "source": "SecurityWeek",
+      "pubDate": "2026-12-14T12:06:52.000Z",
+      "snippet": "In September, a threat actor accessed Deloitte’s payroll records, which contain employees’ personal and financial information. The post Deloitte Notifies US Employees of Payroll Data Breach appeared first on SecurityWeek…"
+    },
+    {
+      "title": "Microsoft says December security updates may fail on some PCs",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-14T11:46:23.000Z",
+      "snippet": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]"
+    },
+    {
+      "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+      "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-14T11:40:03.000Z",
+      "snippet": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any…"
+    },
+    {
+      "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+      "link": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+      "source": "SecurityWeek",
+      "pubDate": "2026-12-14T11:03:06.000Z",
+      "snippet": "A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS. The post US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks appeared first on Security…"
+    },
+    {
+      "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+      "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-14T10:59:08.000Z",
+      "snippet": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential a…"
+    },
+    {
+      "title": "Deloitte discloses data breach affecting employee payroll info",
+      "link": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-14T10:40:07.000Z",
+      "snippet": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]"
+    },
+    {
+      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+      "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-14T10:03:00.000Z",
+      "snippet": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Ser…"
+    },
+    {
+      "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+      "link": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-14T09:28:23.000Z",
+      "snippet": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app pr…"
+    },
+    {
+      "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+      "link": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+      "source": "SecurityWeek",
+      "pubDate": "2026-12-14T09:26:25.000Z",
+      "snippet": "Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity. The post Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States appeared first on SecurityWeek ."
+    },
+    {
+      "title": "Five European Airlines Disclose Customer Data Breaches",
+      "link": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+      "source": "SecurityWeek",
+      "pubDate": "2026-12-14T09:02:47.000Z",
+      "snippet": "A breach at payment provider APEXX Global alone has impacted more than 575,000 customers of three European airlines. The post Five European Airlines Disclose Customer Data Breaches appeared first on SecurityWeek ."
+    },
+    {
+      "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-14T08:44:29.000Z",
+      "snippet": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]"
+    },
+    {
+      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-14T07:57:25.000Z",
+      "snippet": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Clau…"
+    },
+    {
+      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+      "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-14T07:48:35.000Z",
+      "snippet": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI…"
+    },
+    {
+      "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
+      "link": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
+      "source": "The Record",
+      "pubDate": "2026-12-14T00:00:00.000Z",
+      "snippet": "Britain on Monday accused the signals intelligence arm of Russia’s Federal Security Service (FSB) of carrying out a cyberattack on its energy sector in June and imposed sanctions on the unit it blamed for the operation."
+    },
     {
       "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
       "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
@@ -83,7 +237,7 @@
       "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
       "source": "Dark Reading",
       "pubDate": "2026-12-11T21:13:30.000Z",
-      "snippet": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members."
+      "snippet": "It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members."
     },
     {
       "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
@@ -114,13 +268,6 @@
       "snippet": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]"
     },
     {
-      "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
-      "link": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
-      "source": "The Record",
-      "pubDate": "2026-12-11T18:55:00.000Z",
-      "snippet": "The Department of Labor told Recorded Future News that it is coordinating with multiple state agencies to address the outages, which were first reported on Thursday."
-    },
-    {
       "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
       "link": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
       "source": "Dark Reading",
@@ -132,7 +279,7 @@
       "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
       "source": "Dark Reading",
       "pubDate": "2026-12-11T18:24:17.000Z",
-      "snippet": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say."
+      "snippet": "GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts."
     },
     {
       "title": "Czech government shuts down IT systems to contain cyberattack",
@@ -170,25 +317,11 @@
       "snippet": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) f…"
     },
     {
-      "title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
-      "link": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
-      "source": "The Record",
-      "pubDate": "2026-12-11T16:28:00.000Z",
-      "snippet": "Researcher Eaton Zveare breached the passport systems of six countries and posted information about the vulnerabilities he exploited, as well as redacted images from celebrities' and politicians' passports."
-    },
-    {
       "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
       "link": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
       "source": "SecurityWeek",
       "pubDate": "2026-12-11T15:25:18.000Z",
       "snippet": "Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware. The post In Other News: Cyber C…"
-    },
-    {
-      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-      "link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-11T15:01:11.000Z",
-      "snippet": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critic…"
     },
     {
       "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
@@ -198,13 +331,6 @@
       "snippet": "Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover. The post Your Board Knows the Cybersecurity Budget…"
     },
     {
-      "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
-      "link": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
-      "source": "SecurityWeek",
-      "pubDate": "2026-12-11T14:00:00.000Z",
-      "snippet": "Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure. The post IBM Eyes $30 Billion Quantum B…"
-    },
-    {
       "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
       "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
       "source": "The Hacker News",
@@ -212,137 +338,11 @@
       "snippet": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CV…"
     },
     {
-      "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
-      "link": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
-      "source": "SecurityWeek",
-      "pubDate": "2026-12-11T13:32:50.000Z",
-      "snippet": "A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers. The post GitHub Confirms Customer Data Stolen in May Cyberattack appeared first on Sec…"
-    },
-    {
       "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
       "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
       "source": "Krebs on Security",
       "pubDate": "2026-12-11T13:07:34.000Z",
       "snippet": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation.…"
-    },
-    {
-      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-      "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-11T12:40:00.000Z",
-      "snippet": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would ac…"
-    },
-    {
-      "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
-      "link": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
-      "source": "SecurityWeek",
-      "pubDate": "2026-12-11T12:15:28.000Z",
-      "snippet": "Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine. The post Authorities Dismantle Chaos Ransomware Infrastructure appeared first on SecurityWeek ."
-    },
-    {
-      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-11T12:00:03.000Z",
-      "snippet": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported.…"
-    },
-    {
-      "title": "Avant Data Breach Impacts Close to 11 Million People",
-      "link": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
-      "source": "SecurityWeek",
-      "pubDate": "2026-12-11T11:54:55.000Z",
-      "snippet": "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026. The post Avant Data Breach Impacts Close to 11 Million People appeared first on SecurityWeek ."
-    },
-    {
-      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-      "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-11T10:58:58.000Z",
-      "snippet": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]"
-    },
-    {
-      "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
-      "link": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
-      "source": "SecurityWeek",
-      "pubDate": "2026-12-11T10:42:05.000Z",
-      "snippet": "CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service (DoS). The post Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability appeared first on Securit…"
-    },
-    {
-      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-11T09:34:17.000Z",
-      "snippet": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]"
-    },
-    {
-      "title": "Intel&#8217;s Etherscape Attack Turns Network Cards Into a VM Escape Route",
-      "link": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
-      "source": "SecurityWeek",
-      "pubDate": "2026-12-11T09:33:14.000Z",
-      "snippet": "Intel’s INT31 team showed how a malicious cloud tenant could escape a VM and run code in the host kernel via network card drivers. The post Intel&#8217;s Etherscape Attack Turns Network Cards Into a VM Escape Route appea…"
-    },
-    {
-      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-      "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-11T09:19:37.000Z",
-      "snippet": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. T…"
-    },
-    {
-      "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
-      "link": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
-      "source": "SecurityWeek",
-      "pubDate": "2026-12-11T08:56:38.000Z",
-      "snippet": "There are more than 2 million internet-accessible IIS servers and approximately 17.8 million IIS web properties. The post Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw appeared first on SecurityWeek ."
-    },
-    {
-      "title": "Microsoft confirms Windows Hello issues after December updates",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-11T08:23:15.000Z",
-      "snippet": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]"
-    },
-    {
-      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-      "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-11T08:13:21.000Z",
-      "snippet": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its…"
-    },
-    {
-      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-      "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-11T07:19:57.000Z",
-      "snippet": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yester…"
-    },
-    {
-      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-      "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-11T07:06:30.000Z",
-      "snippet": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product…"
-    },
-    {
-      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-11T07:04:46.000Z",
-      "snippet": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]"
-    },
-    {
-      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-      "link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-11T06:35:13.000Z",
-      "snippet": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls W…"
-    },
-    {
-      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-      "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-11T05:03:54.000Z",
-      "snippet": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1),…"
     },
     {
       "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
