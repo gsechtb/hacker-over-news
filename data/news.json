@@ -1,6 +1,48 @@
 {
-  "generatedAt": "2026-12-16T21:05:37.216Z",
+  "generatedAt": "2026-12-17T05:54:54.993Z",
   "items": [
+    {
+      "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+      "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+      "source": "SecurityWeek",
+      "pubDate": "2026-12-17T05:31:30.000Z",
+      "snippet": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek…"
+    },
+    {
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-17T01:34:34.000Z",
+      "snippet": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]"
+    },
+    {
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-16T22:32:21.000Z",
+      "snippet": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]"
+    },
+    {
+      "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+      "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+      "source": "Dark Reading",
+      "pubDate": "2026-12-16T22:23:17.000Z",
+      "snippet": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections."
+    },
+    {
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-16T21:37:40.000Z",
+      "snippet": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]"
+    },
+    {
+      "title": "Warner plans AI focus as Senate Intel Committee chair",
+      "link": "https://therecord.media/warner-senate-intelligence-ai",
+      "source": "The Record",
+      "pubDate": "2026-12-16T21:00:00.000Z",
+      "snippet": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture t…"
+    },
     {
       "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
       "link": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
@@ -133,13 +175,6 @@
       "source": "Dark Reading",
       "pubDate": "2026-12-16T14:46:24.000Z",
       "snippet": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle."
-    },
-    {
-      "title": "Czech PM blames years of security failures for Interior Ministry cyberattack",
-      "link": "https://therecord.media/czech-republic-cyberattack-babis",
-      "source": "The Record",
-      "pubDate": "2026-12-16T14:45:00.000Z",
-      "snippet": "Czech Prime Minister Andrej Babiš said a cyberattack last week on the country's Interior Ministry was a “systemic failure” that could have inflicted major damage."
     },
     {
       "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
@@ -331,20 +366,6 @@
       "snippet": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more."
     },
     {
-      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-15T20:53:52.000Z",
-      "snippet": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]"
-    },
-    {
-      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-15T20:00:03.000Z",
-      "snippet": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]"
-    },
-    {
       "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
       "link": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
       "source": "Dark Reading",
@@ -352,25 +373,11 @@
       "snippet": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation."
     },
     {
-      "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-      "link": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
-      "source": "SecurityWeek",
-      "pubDate": "2026-12-15T17:26:33.000Z",
-      "snippet": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek ."
-    },
-    {
       "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
       "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
       "source": "The Hacker News",
       "pubDate": "2026-12-15T16:22:43.000Z",
       "snippet": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant…"
-    },
-    {
-      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-15T16:18:25.000Z",
-      "snippet": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]"
     },
     {
       "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
@@ -413,13 +420,6 @@
       "source": "Dark Reading",
       "pubDate": "2026-12-11T21:13:30.000Z",
       "snippet": "It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members."
-    },
-    {
-      "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
-      "source": "Dark Reading",
-      "pubDate": "2026-12-11T18:26:41.000Z",
-      "snippet": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat."
     }
   ]
 }
