@@ -1,6 +1,125 @@
 {
-  "generatedAt": "2026-12-18T12:49:37.457Z",
+  "generatedAt": "2026-12-18T22:00:58.503Z",
   "items": [
+    {
+      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+      "source": "Dark Reading",
+      "pubDate": "2026-12-18T21:36:22.000Z",
+      "snippet": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era."
+    },
+    {
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-18T21:11:31.000Z",
+      "snippet": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]"
+    },
+    {
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-18T20:12:09.000Z",
+      "snippet": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]"
+    },
+    {
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-18T19:54:51.000Z",
+      "snippet": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]"
+    },
+    {
+      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+      "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+      "source": "Dark Reading",
+      "pubDate": "2026-12-18T18:38:26.000Z",
+      "snippet": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog."
+    },
+    {
+      "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
+      "link": "https://therecord.media/italy-social-media-ban-children",
+      "source": "The Record",
+      "pubDate": "2026-12-18T18:32:00.000Z",
+      "snippet": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban."
+    },
+    {
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-18T17:45:31.000Z",
+      "snippet": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is de…"
+    },
+    {
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-18T17:44:35.000Z",
+      "snippet": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help custom…"
+    },
+    {
+      "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+      "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "source": "The Record",
+      "pubDate": "2026-12-18T15:22:00.000Z",
+      "snippet": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2…"
+    },
+    {
+      "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+      "link": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+      "source": "The Record",
+      "pubDate": "2026-12-18T15:21:00.000Z",
+      "snippet": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach."
+    },
+    {
+      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-18T15:00:10.000Z",
+      "snippet": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing…"
+    },
+    {
+      "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
+      "link": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
+      "source": "Dark Reading",
+      "pubDate": "2026-12-18T15:00:00.000Z",
+      "snippet": "If your team can't report time to ownership, you need to build that metric."
+    },
+    {
+      "title": "In Other News: Deloitte Breach Affects 390k, Google&#8217;s Gemini Titanium, Record Crypto Theft",
+      "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+      "source": "SecurityWeek",
+      "pubDate": "2026-12-18T14:36:17.000Z",
+      "snippet": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes &#038; Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google&#8217;s…"
+    },
+    {
+      "title": "Fake Job Interview Led to 1Password Data Breach",
+      "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+      "source": "SecurityWeek",
+      "pubDate": "2026-12-18T14:31:09.000Z",
+      "snippet": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on Security…"
+    },
+    {
+      "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+      "link": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+      "source": "The Record",
+      "pubDate": "2026-12-18T14:20:00.000Z",
+      "snippet": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that surreptitiously insta…"
+    },
+    {
+      "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+      "link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+      "source": "Dark Reading",
+      "pubDate": "2026-12-18T14:00:00.000Z",
+      "snippet": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk."
+    },
+    {
+      "title": "Microsoft Security Scan Triggered Major Azure Outage",
+      "link": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+      "source": "SecurityWeek",
+      "pubDate": "2026-12-18T12:53:57.000Z",
+      "snippet": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek ."
+    },
     {
       "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
       "link": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
@@ -28,6 +147,13 @@
       "source": "The Hacker News",
       "pubDate": "2026-12-18T11:37:38.000Z",
       "snippet": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is…"
+    },
+    {
+      "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+      "link": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+      "source": "The Record",
+      "pubDate": "2026-12-18T11:26:00.000Z",
+      "snippet": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches…"
     },
     {
       "title": "How to Prove Your AI Guardrails Stop Real Attacks",
@@ -135,25 +261,11 @@
       "snippet": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to exe…"
     },
     {
-      "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
-      "link": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
-      "source": "The Record",
-      "pubDate": "2026-12-18T00:00:00.000Z",
-      "snippet": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches…"
-    },
-    {
-      "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
-      "link": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
-      "source": "The Record",
-      "pubDate": "2026-12-18T00:00:00.000Z",
-      "snippet": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis."
-    },
-    {
-      "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
-      "link": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
-      "source": "The Record",
-      "pubDate": "2026-12-18T00:00:00.000Z",
-      "snippet": "A Russian national was sentenced to 100 months in prison after pleading guilty to charges related to multiple cyberattacks he launched on U.S. and European energy infrastructure and hotels."
+      "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
+      "source": "Dark Reading",
+      "pubDate": "2026-12-17T22:55:02.000Z",
+      "snippet": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다."
     },
     {
       "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
@@ -184,13 +296,6 @@
       "snippet": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's…"
     },
     {
-      "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
-      "link": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
-      "source": "The Record",
-      "pubDate": "2026-12-17T19:33:00.000Z",
-      "snippet": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than gove…"
-    },
-    {
       "title": "Redis suffers security breach exposing customer database backups",
       "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
       "source": "BleepingComputer",
@@ -210,13 +315,6 @@
       "source": "SecurityWeek",
       "pubDate": "2026-12-17T18:35:51.000Z",
       "snippet": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on…"
-    },
-    {
-      "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
-      "link": "https://therecord.media/canada-alberta-cyberattack-data",
-      "source": "The Record",
-      "pubDate": "2026-12-17T17:45:00.000Z",
-      "snippet": "More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information."
     },
     {
       "title": "Germany sends Android device alerts to Keenadu malware victims",
@@ -254,13 +352,6 @@
       "snippet": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the…"
     },
     {
-      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-      "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-17T14:49:19.000Z",
-      "snippet": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence…"
-    },
-    {
       "title": "Redis Development Systems Hacked, Customer Data Exposed",
       "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
       "source": "SecurityWeek",
@@ -273,62 +364,6 @@
       "source": "BleepingComputer",
       "pubDate": "2026-12-17T14:27:54.000Z",
       "snippet": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]"
-    },
-    {
-      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-      "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-17T14:24:20.000Z",
-      "snippet": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human…"
-    },
-    {
-      "title": "TikTok fined $2 bilion in Europe over addictive design",
-      "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-17T13:24:48.000Z",
-      "snippet": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]"
-    },
-    {
-      "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
-      "link": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
-      "source": "SecurityWeek",
-      "pubDate": "2026-12-17T12:34:51.000Z",
-      "snippet": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first o…"
-    },
-    {
-      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-17T12:21:42.000Z",
-      "snippet": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]"
-    },
-    {
-      "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-      "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-      "source": "SecurityWeek",
-      "pubDate": "2026-12-17T11:53:15.000Z",
-      "snippet": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeare…"
-    },
-    {
-      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-17T11:19:46.000Z",
-      "snippet": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]"
-    },
-    {
-      "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
-      "link": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
-      "source": "SecurityWeek",
-      "pubDate": "2026-12-17T10:54:33.000Z",
-      "snippet": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWe…"
-    },
-    {
-      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-      "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-17T10:00:00.000Z",
-      "snippet": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]"
     },
     {
       "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
@@ -385,41 +420,6 @@
       "source": "Dark Reading",
       "pubDate": "2026-12-15T22:27:20.000Z",
       "snippet": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research."
-    },
-    {
-      "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
-      "link": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
-      "source": "Dark Reading",
-      "pubDate": "2026-12-15T22:23:42.000Z",
-      "snippet": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys."
-    },
-    {
-      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-      "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-      "source": "Dark Reading",
-      "pubDate": "2026-12-15T22:06:45.000Z",
-      "snippet": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations."
-    },
-    {
-      "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
-      "link": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
-      "source": "Dark Reading",
-      "pubDate": "2026-12-15T21:06:58.000Z",
-      "snippet": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more."
-    },
-    {
-      "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
-      "source": "Dark Reading",
-      "pubDate": "2026-12-15T17:46:26.000Z",
-      "snippet": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation."
-    },
-    {
-      "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
-      "source": "Dark Reading",
-      "pubDate": "2026-12-14T22:32:08.000Z",
-      "snippet": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days."
     }
   ]
 }
