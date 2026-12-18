@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-17T22:07:47.370Z",
+  "generatedAt": "2026-12-18T05:26:29.584Z",
   "items": [
+    {
+      "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+      "source": "Dark Reading",
+      "pubDate": "2026-12-17T22:35:32.000Z",
+      "snippet": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions."
+    },
     {
       "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
       "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
@@ -413,13 +420,6 @@
       "source": "Dark Reading",
       "pubDate": "2026-12-14T22:32:08.000Z",
       "snippet": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days."
-    },
-    {
-      "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
-      "source": "Dark Reading",
-      "pubDate": "2026-12-14T20:49:59.000Z",
-      "snippet": "The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets."
     }
   ]
 }
