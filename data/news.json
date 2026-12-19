@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:07:43.116Z",
+  "generatedAt": "2026-12-19T21:20:44.729Z",
   "items": [
     {
       "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
@@ -13,7 +13,7 @@
       "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
       "source": "BleepingComputer",
       "pubDate": "2026-12-19T15:17:34.000Z",
-      "snippet": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]"
+      "snippet": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]"
     },
     {
       "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
