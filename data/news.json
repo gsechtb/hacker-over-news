@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-20T05:03:47.930Z",
+  "generatedAt": "2026-12-20T12:20:50.895Z",
   "items": [
+    {
+      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "source": "SecurityWeek",
+      "pubDate": "2026-12-20T11:00:00.000Z",
+      "snippet": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on Security…"
+    },
     {
       "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
       "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
@@ -259,13 +266,6 @@
       "source": "SecurityWeek",
       "pubDate": "2026-12-18T09:12:30.000Z",
       "snippet": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on…"
-    },
-    {
-      "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
-      "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
-      "source": "SecurityWeek",
-      "pubDate": "2026-12-18T09:06:31.000Z",
-      "snippet": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared fi…"
     },
     {
       "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
