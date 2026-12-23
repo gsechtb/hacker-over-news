@@ -1,6 +1,139 @@
 {
-  "generatedAt": "2026-12-23T13:52:01.125Z",
+  "generatedAt": "2026-12-23T22:58:58.290Z",
   "items": [
+    {
+      "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+      "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+      "source": "Dark Reading",
+      "pubDate": "2027-02-09T16:00:00.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+      "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+      "source": "The Record",
+      "pubDate": "2026-12-23T21:25:00.000Z",
+      "snippet": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit."
+    },
+    {
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-23T20:56:29.000Z",
+      "snippet": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]"
+    },
+    {
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-23T20:19:22.000Z",
+      "snippet": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]"
+    },
+    {
+      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+      "source": "Dark Reading",
+      "pubDate": "2026-12-23T20:00:16.000Z",
+      "snippet": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come."
+    },
+    {
+      "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+      "link": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+      "source": "The Record",
+      "pubDate": "2026-12-23T20:00:00.000Z",
+      "snippet": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S."
+    },
+    {
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-23T19:36:16.000Z",
+      "snippet": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026…"
+    },
+    {
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-23T18:33:14.000Z",
+      "snippet": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]"
+    },
+    {
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-23T17:40:49.000Z",
+      "snippet": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]"
+    },
+    {
+      "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+      "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+      "source": "Dark Reading",
+      "pubDate": "2026-12-23T17:05:31.000Z",
+      "snippet": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers."
+    },
+    {
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-23T16:50:51.000Z",
+      "snippet": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent…"
+    },
+    {
+      "title": "Fidelity becomes latest UK investment platform to report data breach",
+      "link": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+      "source": "The Record",
+      "pubDate": "2026-12-23T16:30:00.000Z",
+      "snippet": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas."
+    },
+    {
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-23T16:09:00.000Z",
+      "snippet": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the…"
+    },
+    {
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-23T15:43:25.000Z",
+      "snippet": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an…"
+    },
+    {
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-23T15:29:06.000Z",
+      "snippet": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download we…"
+    },
+    {
+      "title": "Suspected scam compound boss extradited to US from Japan",
+      "link": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
+      "source": "The Record",
+      "pubDate": "2026-12-23T15:20:00.000Z",
+      "snippet": "Chinese national Su Yuanmiao appeared in a U.S. federal court on Tuesday — the first time a suspected leader of the scamming industry in Southeast Asia has been brought to the U.S. to face charges."
+    },
+    {
+      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-23T15:00:10.000Z",
+      "snippet": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]"
+    },
+    {
+      "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
+      "link": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+      "source": "The Record",
+      "pubDate": "2026-12-23T14:33:00.000Z",
+      "snippet": "Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was “investigating a security problem\" affecting two of its services."
+    },
+    {
+      "title": "Game marketplace itch.io discloses data breach affecting early users",
+      "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-23T13:54:39.000Z",
+      "snippet": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]"
+    },
     {
       "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
       "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
@@ -128,6 +261,13 @@
       "snippet": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace."
     },
     {
+      "title": "Identity Security 2027: Four Predictions and Recommendations",
+      "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+      "source": "Dark Reading",
+      "pubDate": "2026-12-22T21:30:16.000Z",
+      "snippet": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year."
+    },
+    {
       "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
       "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
       "source": "BleepingComputer",
@@ -142,13 +282,6 @@
       "snippet": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction."
     },
     {
-      "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
-      "link": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
-      "source": "The Record",
-      "pubDate": "2026-12-22T18:51:00.000Z",
-      "snippet": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, a…"
-    },
-    {
       "title": "German police investigate teen behind AI-built Prime Market drug platform",
       "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
       "source": "BleepingComputer",
@@ -156,25 +289,11 @@
       "snippet": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]"
     },
     {
-      "title": "FTC sues Roblox, alleging it failed to protect children from predators",
-      "link": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
-      "source": "The Record",
-      "pubDate": "2026-12-22T18:14:00.000Z",
-      "snippet": "At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players."
-    },
-    {
       "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
       "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
       "source": "The Hacker News",
       "pubDate": "2026-12-22T17:42:41.000Z",
       "snippet": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account pass…"
-    },
-    {
-      "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
-      "link": "https://therecord.media/uk-labor-party-data-breach",
-      "source": "The Record",
-      "pubDate": "2026-12-22T17:39:00.000Z",
-      "snippet": "In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised."
     },
     {
       "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
@@ -198,32 +317,11 @@
       "snippet": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions…"
     },
     {
-      "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
-      "link": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
-      "source": "The Record",
-      "pubDate": "2026-12-22T16:20:00.000Z",
-      "snippet": "Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI."
-    },
-    {
       "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
       "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
       "source": "BleepingComputer",
       "pubDate": "2026-12-22T15:36:47.000Z",
       "snippet": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]"
-    },
-    {
-      "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
-      "link": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
-      "source": "The Record",
-      "pubDate": "2026-12-22T15:30:00.000Z",
-      "snippet": "After discovering the hackers in USPS systems, they “took appropriate steps to investigate, contain, and remediate the activity.”"
-    },
-    {
-      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-      "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-22T14:53:38.000Z",
-      "snippet": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp; According to reports from Aikido, Endor Labs, JFr…"
     },
     {
       "title": "Game Over: Continue?",
@@ -261,55 +359,6 @@
       "snippet": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]"
     },
     {
-      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-22T12:01:04.000Z",
-      "snippet": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Cl…"
-    },
-    {
-      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-      "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-22T12:00:00.000Z",
-      "snippet": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its M…"
-    },
-    {
-      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-22T11:11:31.000Z",
-      "snippet": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]"
-    },
-    {
-      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-22T10:05:05.000Z",
-      "snippet": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]"
-    },
-    {
-      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-      "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-22T09:01:11.000Z",
-      "snippet": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]"
-    },
-    {
-      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-      "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-22T08:51:20.000Z",
-      "snippet": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server e…"
-    },
-    {
-      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-      "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-22T07:33:08.000Z",
-      "snippet": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 202…"
-    },
-    {
       "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
       "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
       "source": "Dark Reading",
@@ -324,13 +373,6 @@
       "snippet": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader o…"
     },
     {
-      "title": "Yazio data breach exposes personal data of 26.5 million users",
-      "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-21T23:00:16.000Z",
-      "snippet": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]"
-    },
-    {
       "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
       "source": "Dark Reading",
@@ -338,25 +380,11 @@
       "snippet": "A phony &quot;live coding challenge&quot; posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps."
     },
     {
-      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-      "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-21T21:02:55.000Z",
-      "snippet": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]"
-    },
-    {
       "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
       "link": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
       "source": "Dark Reading",
       "pubDate": "2026-12-21T19:31:58.000Z",
       "snippet": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims."
-    },
-    {
-      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-21T19:02:59.000Z",
-      "snippet": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]"
     },
     {
       "title": "How SelectQuote Turned Compliance Into Better Access Control",
@@ -392,34 +420,6 @@
       "source": "Dark Reading",
       "pubDate": "2026-12-21T11:05:15.000Z",
       "snippet": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027."
-    },
-    {
-      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-      "source": "Dark Reading",
-      "pubDate": "2026-12-18T21:36:22.000Z",
-      "snippet": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era."
-    },
-    {
-      "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
-      "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
-      "source": "Dark Reading",
-      "pubDate": "2026-12-18T20:11:56.000Z",
-      "snippet": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard."
-    },
-    {
-      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-      "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-      "source": "Dark Reading",
-      "pubDate": "2026-12-18T18:38:26.000Z",
-      "snippet": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog."
-    },
-    {
-      "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
-      "link": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
-      "source": "Dark Reading",
-      "pubDate": "2026-12-18T15:00:00.000Z",
-      "snippet": "If your team can't report time to ownership, you need to build that metric."
     }
   ]
 }
