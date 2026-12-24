@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:08:48.144Z",
+  "generatedAt": "2026-12-24T13:56:13.933Z",
   "items": [
     {
       "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
@@ -7,6 +7,97 @@
       "source": "Dark Reading",
       "pubDate": "2027-02-09T16:00:00.000Z",
       "snippet": ""
+    },
+    {
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-24T13:02:50.000Z",
+      "snippet": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]"
+    },
+    {
+      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+      "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+      "source": "SecurityWeek",
+      "pubDate": "2026-12-24T12:34:14.000Z",
+      "snippet": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek ."
+    },
+    {
+      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+      "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "pubDate": "2026-12-24T12:25:47.000Z",
+      "snippet": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek ."
+    },
+    {
+      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+      "source": "SecurityWeek",
+      "pubDate": "2026-12-24T12:19:04.000Z",
+      "snippet": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on Se…"
+    },
+    {
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-24T10:50:25.000Z",
+      "snippet": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]"
+    },
+    {
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-24T09:49:51.000Z",
+      "snippet": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]"
+    },
+    {
+      "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+      "link": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+      "source": "The Record",
+      "pubDate": "2026-12-24T09:30:00.000Z",
+      "snippet": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested w…"
+    },
+    {
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-24T09:24:19.000Z",
+      "snippet": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog,…"
+    },
+    {
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-24T09:24:16.000Z",
+      "snippet": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-1…"
+    },
+    {
+      "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+      "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+      "source": "SecurityWeek",
+      "pubDate": "2026-12-24T08:59:53.000Z",
+      "snippet": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on…"
+    },
+    {
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-24T06:32:03.000Z",
+      "snippet": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a ses…"
+    },
+    {
+      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+      "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+      "source": "SecurityWeek",
+      "pubDate": "2026-12-24T06:29:15.000Z",
+      "snippet": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared…"
+    },
+    {
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-24T05:48:28.000Z",
+      "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, cit…"
     },
     {
       "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
@@ -121,13 +212,6 @@
       "snippet": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]"
     },
     {
-      "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
-      "link": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
-      "source": "The Record",
-      "pubDate": "2026-12-23T14:33:00.000Z",
-      "snippet": "Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was “investigating a security problem\" affecting two of its services."
-    },
-    {
       "title": "Game marketplace itch.io discloses data breach affecting early users",
       "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
       "source": "BleepingComputer",
@@ -226,20 +310,6 @@
       "snippet": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]"
     },
     {
-      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-      "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-23T08:21:46.000Z",
-      "snippet": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with ne…"
-    },
-    {
-      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-      "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-23T08:06:55.000Z",
-      "snippet": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. T…"
-    },
-    {
       "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
       "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
       "source": "SecurityWeek",
@@ -287,76 +357,6 @@
       "source": "BleepingComputer",
       "pubDate": "2026-12-22T18:50:58.000Z",
       "snippet": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]"
-    },
-    {
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-22T17:42:41.000Z",
-      "snippet": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account pass…"
-    },
-    {
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-22T17:31:20.000Z",
-      "snippet": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor au…"
-    },
-    {
-      "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
-      "link": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
-      "source": "SecurityWeek",
-      "pubDate": "2026-12-22T16:33:51.000Z",
-      "snippet": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWee…"
-    },
-    {
-      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-22T16:32:08.000Z",
-      "snippet": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions…"
-    },
-    {
-      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-22T15:36:47.000Z",
-      "snippet": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]"
-    },
-    {
-      "title": "Game Over: Continue?",
-      "link": "https://www.securityweek.com/game-over-continue/",
-      "source": "SecurityWeek",
-      "pubDate": "2026-12-22T14:30:00.000Z",
-      "snippet": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek ."
-    },
-    {
-      "title": "OpenAI&#8217;s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
-      "link": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
-      "source": "SecurityWeek",
-      "pubDate": "2026-12-22T13:47:29.000Z",
-      "snippet": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI&#8217;s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared…"
-    },
-    {
-      "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
-      "link": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
-      "source": "SecurityWeek",
-      "pubDate": "2026-12-22T13:33:46.000Z",
-      "snippet": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors,…"
-    },
-    {
-      "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
-      "link": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
-      "source": "SecurityWeek",
-      "pubDate": "2026-12-22T12:26:58.000Z",
-      "snippet": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek ."
-    },
-    {
-      "title": "Archetyp dark web marketplace admin gets nine years in prison",
-      "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-22T12:17:34.000Z",
-      "snippet": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]"
     },
     {
       "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
