@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:56:13.933Z",
+  "generatedAt": "2026-12-24T22:57:55.832Z",
   "items": [
     {
       "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
@@ -7,6 +7,62 @@
       "source": "Dark Reading",
       "pubDate": "2027-02-09T16:00:00.000Z",
       "snippet": ""
+    },
+    {
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-24T20:35:45.000Z",
+      "snippet": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]"
+    },
+    {
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-24T16:02:30.000Z",
+      "snippet": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (A…"
+    },
+    {
+      "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+      "link": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+      "source": "The Record",
+      "pubDate": "2026-12-24T15:00:00.000Z",
+      "snippet": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states."
+    },
+    {
+      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+      "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+      "source": "Dark Reading",
+      "pubDate": "2026-12-24T14:30:00.000Z",
+      "snippet": "Security culture works best when the dull, essential routines become the easiest thing for people to do."
+    },
+    {
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-24T14:09:37.000Z",
+      "snippet": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eigh…"
+    },
+    {
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-24T14:06:20.000Z",
+      "snippet": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office h…"
+    },
+    {
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-24T14:00:43.000Z",
+      "snippet": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]"
+    },
+    {
+      "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+      "link": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+      "source": "Dark Reading",
+      "pubDate": "2026-12-24T14:00:33.000Z",
+      "snippet": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate."
     },
     {
       "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
@@ -100,6 +156,13 @@
       "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, cit…"
     },
     {
+      "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
+      "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+      "source": "Dark Reading",
+      "pubDate": "2026-12-23T22:51:14.000Z",
+      "snippet": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent."
+    },
+    {
       "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
       "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
       "source": "The Record",
@@ -140,6 +203,13 @@
       "source": "The Hacker News",
       "pubDate": "2026-12-23T19:36:16.000Z",
       "snippet": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026…"
+    },
+    {
+      "title": "Healthcare Gets New AI-Focused Playbooks",
+      "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+      "source": "Dark Reading",
+      "pubDate": "2026-12-23T18:49:38.000Z",
+      "snippet": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations."
     },
     {
       "title": "W3C resets all account passwords after hackers breach its systems",
@@ -198,13 +268,6 @@
       "snippet": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download we…"
     },
     {
-      "title": "Suspected scam compound boss extradited to US from Japan",
-      "link": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
-      "source": "The Record",
-      "pubDate": "2026-12-23T15:20:00.000Z",
-      "snippet": "Chinese national Su Yuanmiao appeared in a U.S. federal court on Tuesday — the first time a suspected leader of the scamming industry in Southeast Asia has been brought to the U.S. to face charges."
-    },
-    {
       "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
       "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
       "source": "BleepingComputer",
@@ -254,32 +317,11 @@
       "snippet": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek ."
     },
     {
-      "title": "Why Helpdesk Verification Has to Work Both Ways",
-      "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-23T11:43:04.000Z",
-      "snippet": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they…"
-    },
-    {
-      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-      "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-23T11:41:17.000Z",
-      "snippet": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[…"
-    },
-    {
       "title": "Financial services giant Voya discloses data breach affecting advisors",
       "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
       "source": "BleepingComputer",
       "pubDate": "2026-12-23T10:40:05.000Z",
       "snippet": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]"
-    },
-    {
-      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-      "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-23T10:00:46.000Z",
-      "snippet": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the d…"
     },
     {
       "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
@@ -338,25 +380,11 @@
       "snippet": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year."
     },
     {
-      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-22T21:25:12.000Z",
-      "snippet": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]"
-    },
-    {
       "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
       "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
       "source": "Dark Reading",
       "pubDate": "2026-12-22T19:22:06.000Z",
       "snippet": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction."
-    },
-    {
-      "title": "German police investigate teen behind AI-built Prime Market drug platform",
-      "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-22T18:50:58.000Z",
-      "snippet": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]"
     },
     {
       "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
@@ -392,34 +420,6 @@
       "source": "Dark Reading",
       "pubDate": "2026-12-21T15:27:39.000Z",
       "snippet": "Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits."
-    },
-    {
-      "title": "America's Cybersecurity Wake-Up Call",
-      "link": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
-      "source": "Dark Reading",
-      "pubDate": "2026-12-21T14:00:24.000Z",
-      "snippet": "How the US cybersecurity community can put its expertise and know-how behind solutions to today's mounting risk."
-    },
-    {
-      "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
-      "link": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
-      "source": "Dark Reading",
-      "pubDate": "2026-12-21T11:30:35.000Z",
-      "snippet": "Hollie Hennessy of Omdia explains why air gapping and legacy defenses no longer protect OT environments, and how AI, weak visibility and slow identity management adoption widen security gaps."
-    },
-    {
-      "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
-      "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
-      "source": "Dark Reading",
-      "pubDate": "2026-12-21T11:14:11.000Z",
-      "snippet": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience."
-    },
-    {
-      "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
-      "link": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
-      "source": "Dark Reading",
-      "pubDate": "2026-12-21T11:05:15.000Z",
-      "snippet": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027."
     }
   ]
 }
