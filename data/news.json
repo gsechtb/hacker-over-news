@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:50:20.685Z",
+  "generatedAt": "2026-12-25T22:58:02.849Z",
   "items": [
     {
       "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
@@ -7,6 +7,34 @@
       "source": "Dark Reading",
       "pubDate": "2027-02-09T16:00:00.000Z",
       "snippet": ""
+    },
+    {
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-25T18:28:52.000Z",
+      "snippet": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"T…"
+    },
+    {
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-25T17:19:21.000Z",
+      "snippet": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched…"
+    },
+    {
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-25T15:53:47.000Z",
+      "snippet": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL co…"
+    },
+    {
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-25T15:21:32.000Z",
+      "snippet": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]"
     },
     {
       "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
@@ -240,13 +268,6 @@
       "snippet": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S."
     },
     {
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-23T19:36:16.000Z",
-      "snippet": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026…"
-    },
-    {
       "title": "Healthcare Gets New AI-Focused Playbooks",
       "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
       "source": "Dark Reading",
@@ -275,25 +296,11 @@
       "snippet": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers."
     },
     {
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-23T16:50:51.000Z",
-      "snippet": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent…"
-    },
-    {
       "title": "Fidelity becomes latest UK investment platform to report data breach",
       "link": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
       "source": "The Record",
       "pubDate": "2026-12-23T16:30:00.000Z",
       "snippet": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas."
-    },
-    {
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-23T16:09:00.000Z",
-      "snippet": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the…"
     },
     {
       "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
@@ -357,13 +364,6 @@
       "source": "BleepingComputer",
       "pubDate": "2026-12-23T08:30:49.000Z",
       "snippet": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]"
-    },
-    {
-      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-      "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-22T22:32:06.000Z",
-      "snippet": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]"
     },
     {
       "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
