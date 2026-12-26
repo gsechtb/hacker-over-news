@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T22:58:02.849Z",
+  "generatedAt": "2026-12-26T05:56:09.348Z",
   "items": [
     {
       "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
@@ -7,6 +7,13 @@
       "source": "Dark Reading",
       "pubDate": "2027-02-09T16:00:00.000Z",
       "snippet": ""
+    },
+    {
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "source": "The Hacker News",
+      "pubDate": "2026-12-25T22:10:54.000Z",
+      "snippet": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long e…"
     },
     {
       "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
@@ -217,13 +224,6 @@
       "source": "SecurityWeek",
       "pubDate": "2026-12-24T06:29:15.000Z",
       "snippet": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared…"
-    },
-    {
-      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-24T05:48:28.000Z",
-      "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, cit…"
     },
     {
       "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
