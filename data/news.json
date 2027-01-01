@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T19:53:21.677Z",
+  "generatedAt": "2027-01-01T06:57:53.533Z",
   "items": [
     {
       "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
@@ -7,6 +7,27 @@
       "source": "Dark Reading",
       "pubDate": "2027-02-09T16:00:00.000Z",
       "snippet": ""
+    },
+    {
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "source": "The Hacker News",
+      "pubDate": "2027-01-01T05:47:13.000Z",
+      "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160…"
+    },
+    {
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "source": "The Hacker News",
+      "pubDate": "2027-01-01T02:03:26.000Z",
+      "snippet": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgr…"
+    },
+    {
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "source": "BleepingComputer",
+      "pubDate": "2026-12-31T20:56:54.000Z",
+      "snippet": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]"
     },
     {
       "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
@@ -303,13 +324,6 @@
       "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities…"
     },
     {
-      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-      "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-30T02:38:42.000Z",
-      "snippet": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo o…"
-    },
-    {
       "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
       "link": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
       "source": "Dark Reading",
@@ -343,20 +357,6 @@
       "source": "SecurityWeek",
       "pubDate": "2026-12-29T17:58:28.000Z",
       "snippet": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek ."
-    },
-    {
-      "title": "Wyoming declares state of emergency after flood of cyberattacks",
-      "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-29T16:32:43.000Z",
-      "snippet": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]"
-    },
-    {
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-29T16:11:48.000Z",
-      "snippet": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which too…"
     },
     {
       "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
