@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T06:57:53.533Z",
+  "generatedAt": "2027-01-01T19:54:32.736Z",
   "items": [
     {
       "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
@@ -7,6 +7,48 @@
       "source": "Dark Reading",
       "pubDate": "2027-02-09T16:00:00.000Z",
       "snippet": ""
+    },
+    {
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "source": "BleepingComputer",
+      "pubDate": "2027-01-01T13:31:39.000Z",
+      "snippet": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]"
+    },
+    {
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "source": "The Hacker News",
+      "pubDate": "2027-01-01T11:30:00.000Z",
+      "snippet": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise se…"
+    },
+    {
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "source": "The Hacker News",
+      "pubDate": "2027-01-01T11:20:28.000Z",
+      "snippet": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI securit…"
+    },
+    {
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "source": "The Hacker News",
+      "pubDate": "2027-01-01T10:32:44.000Z",
+      "snippet": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop…"
+    },
+    {
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "source": "The Hacker News",
+      "pubDate": "2027-01-01T07:02:29.000Z",
+      "snippet": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers e…"
+    },
+    {
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "source": "The Hacker News",
+      "pubDate": "2027-01-01T06:54:38.000Z",
+      "snippet": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain ac…"
     },
     {
       "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
@@ -219,20 +261,6 @@
       "snippet": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]"
     },
     {
-      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-      "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-30T15:18:58.000Z",
-      "snippet": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on Decemb…"
-    },
-    {
-      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-      "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-30T15:07:26.000Z",
-      "snippet": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-seve…"
-    },
-    {
       "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
       "link": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
       "source": "Dark Reading",
@@ -259,13 +287,6 @@
       "source": "BleepingComputer",
       "pubDate": "2026-12-30T12:51:52.000Z",
       "snippet": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]"
-    },
-    {
-      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-      "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-30T11:42:48.000Z",
-      "snippet": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat…"
     },
     {
       "title": "Coinbase says Christmas Day hack didn't affect customer funds",
@@ -303,25 +324,11 @@
       "snippet": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly…"
     },
     {
-      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-      "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-30T07:57:59.000Z",
-      "snippet": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and terr…"
-    },
-    {
       "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
       "link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
       "source": "SecurityWeek",
       "pubDate": "2026-12-30T07:23:20.000Z",
       "snippet": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek ."
-    },
-    {
-      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-      "source": "The Hacker News",
-      "pubDate": "2026-12-30T05:18:45.000Z",
-      "snippet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities…"
     },
     {
       "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
@@ -343,13 +350,6 @@
       "source": "BleepingComputer",
       "pubDate": "2026-12-29T20:36:45.000Z",
       "snippet": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]"
-    },
-    {
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "source": "BleepingComputer",
-      "pubDate": "2026-12-29T19:17:32.000Z",
-      "snippet": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]"
     },
     {
       "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
